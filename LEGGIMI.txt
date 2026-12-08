@@ -1,0 +1,5 @@
+Sito generato con SiteForge il 08/12/2026, 18:51:35.
+
+Apri index.html per vederlo in locale.
+Per pubblicarlo carica il contenuto di questa cartella su un hosting statico
+(GitHub Pages, Netlify, Cloudflare Pages, Vercel o lo spazio web del tuo provider).
